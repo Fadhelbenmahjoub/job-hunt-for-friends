@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kedma-tn": {
+      "command": "node",
+      "args": ["C:\\Projects\\job-hunt\\servers\\kedma\\dist\\index.js"]
+    }
+  }
+}

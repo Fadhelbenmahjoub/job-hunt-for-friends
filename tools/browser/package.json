@@ -1,0 +1,17 @@
+{
+  "name": "job-application-browser",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local visible Chrome controller for job applications",
+  "scripts": {
+    "start": "node server.mjs",
+    "cli": "node cli.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.65.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

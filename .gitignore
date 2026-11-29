@@ -1,0 +1,18 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+.DS_Store
+coverage/
+.backup/
+# live browser sessions and screenshots of personal forms
+tools/browser/.token
+tools/browser/profile/
+tools/browser/screenshots/
+# private data never belongs in this repo (it lives in Documents\work applications)
+*-cookies.json
+credentials.dat
+# other AI tools keep scratch plans and worktrees here
+.kilo/
+.opencode/

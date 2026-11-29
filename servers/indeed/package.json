@@ -1,0 +1,40 @@
+{
+  "name": "indeed-mcp",
+  "version": "1.1.0",
+  "description": "Browser-backed MCP for Indeed job search, pay preferences and account reads",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "indeed-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "unit": "node test/unit.mjs",
+    "smoke": "node test/smoke.mjs",
+    "verify": "npm run build && npm run typecheck && npm run unit && npm run smoke"
+  },
+  "keywords": [
+    "mcp",
+    "indeed",
+    "jobs",
+    "tunisia"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "cheerio": "^1.1.2",
+    "job-application-core": "*",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

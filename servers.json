@@ -1,0 +1,44 @@
+{
+  "$comment": "Single registry of every MCP server in this workspace. scripts/gen-mcp-config.mjs, scripts/check.mjs, scripts/doctor.mjs and the hub server all read it. Add a server here when you create one.",
+  "servers": [
+    {"key": "job-hunt", "dir": "servers/hub", "site": null, "auth": "none", "writes": true, "timeout": 30000, "purpose": "Local hub: candidate profile, document map, every application across portals, tracker, health checks."},
+    {"key": "kedma-tn", "dir": "servers/kedma", "site": "https://www.kedma.tn", "auth": "none", "writes": false, "timeout": 30000, "purpose": "Public-sector concours and job announcements (read-only)."},
+    {"key": "emploi-tunisie", "dir": "servers/emploi-tunisie-travail", "site": "https://www.emploi-tunisie-travail.com", "auth": "none", "writes": false, "timeout": 60000, "purpose": "Job announcements from the WordPress REST API (read-only)."},
+    {"key": "concourstunisie", "dir": "servers/concourstunisie", "site": "https://concourstunisie.com", "auth": "none", "writes": false, "timeout": 60000, "purpose": "Tunisian concours (مناظرات) and recruitment announcements from the WordPress REST API, with deadline extraction and registration links (read-only)."},
+    {"key": "ins", "dir": "servers/ins", "site": "https://concours.ins.tn", "auth": "none", "writes": false, "timeout": 60000, "purpose": "INS (Institut National de la Statistique) concours portal: list open plans and details (read-only scrape). Registration happens on the portal."},
+    {"key": "talents2germany", "dir": "servers/talents2germany", "site": "https://candidate.talents2germany.de", "auth": "cookies", "portal": "talents2germany", "writes": false, "timeout": 60000, "purpose": "Talents2Germany candidate app: read the signed-in profile from the Next.js page using the token cookie (read-only)."},
+    {"key": "tunisietravail", "dir": "servers/tunisietravail", "site": "https://www.tunisietravail.net", "auth": "none", "writes": false, "timeout": 60000, "purpose": "Tunisie Travail job portal (WordPress REST API): job offers, public-sector concours and overseas employment (read-only)."},
+    {"key": "tunisie-concours", "dir": "servers/tunisie-concours", "site": "https://tunisie-concours.tn", "auth": "none", "writes": false, "timeout": 60000, "purpose": "Tunisie Concours: public concours with deadline/level/region/employer filters, scraped from server-rendered HTML (read-only)."},
+    {"key": "emploitunisie", "dir": "servers/emploitunisie", "site": "https://www.emploitunisie.com", "auth": "browser", "portal": "emploitunisie", "writes": true, "timeout": 120000, "purpose": "Search, offer details and express applications."},
+    {"key": "tanitjobs", "dir": "servers/tanitjobs", "site": "https://www.tanitjobs.com", "auth": "cookies", "portal": "tanitjobs", "requiredCookies": ["PHPSESSID", "session_key"], "writes": true, "timeout": 60000, "purpose": "Authenticated search, account and applications."},
+    {"key": "keejob", "dir": "servers/keejob", "site": "https://www.keejob.com", "auth": "cookies", "portal": "keejob", "requiredCookies": ["sessionid", "csrftoken"], "writes": true, "timeout": 60000, "purpose": "Profile and CV editing, applications."},
+    {"key": "tunisiejob", "dir": "servers/tunisiejob", "site": "https://tunisiejob.tn", "auth": "cookies", "portal": "tunisiejob", "requiredCookies": ["sessionid", "csrftoken"], "writes": true, "timeout": 60000, "purpose": "Search, candidate profile and in-site applications."},
+    {"key": "bayt", "dir": "servers/bayt", "site": "https://www.bayt.com", "auth": "browser", "portal": "bayt", "writes": true, "timeout": 120000, "purpose": "CV and profile editing, search, Easy Apply."},
+    {"key": "indeed", "dir": "servers/indeed", "site": "https://www.indeed.com", "auth": "browser", "portal": "indeed", "writes": true, "timeout": 120000, "purpose": "Search, job details, account reads and Indeed Apply."},
+    {"key": "freelancermap", "dir": "servers/freelancermap", "site": "https://www.freelancermap.com", "auth": "cookies", "portal": "freelancermap", "requiredCookies": ["PHPSESSID", "REMEMBERME"], "writes": true, "timeout": 60000, "purpose": "International freelance projects: search, details, watchlist, messages and applications."},
+    {"key": "careeros", "dir": "servers/careeros", "site": "https://app.thecareeros.com", "auth": "browser", "portal": "careeros", "writes": true, "timeout": 120000, "purpose": "University career platform: job search, job details, saved jobs and the application tracker. Applications happen on employer sites."},
+    {"key": "tunisiefreelance", "dir": "servers/tunisiefreelance", "site": "https://tunisiefreelance.tn", "auth": "browser", "portal": "tunisiefreelance", "writes": true, "timeout": 120000, "purpose": "Tunisian freelance marketplace: job search (public), proposals, account. Account calls run in the signed-in browser."},
+    {"key": "remoteboards", "dir": "servers/remoteboards", "site": null, "auth": "none", "writes": false, "timeout": 60000, "purpose": "Remote jobs from Himalayas, Jobicy, Remote OK and Arbeitnow in one search, with eligibility for Tunisia and apply links (read-only)."},
+    {"key": "emploi-nat", "dir": "servers/emploi-nat", "site": "https://inscription.emploi.nat.tn", "auth": "browser", "portal": "emploi-nat", "writes": true, "timeout": 120000, "purpose": "ANETI national employment portal: candidate profile (address, CIN copy) read and update in the signed-in candidate space; www.emploi.nat.tn is the public portal."}
+  ],
+  "$commentRemote": "Hosted MCP servers used by the agent, not job-site servers: no source folder, no build, no cookies. gen-mcp-config.mjs writes them wherever the client supports remote HTTP servers. Optional \"clients\" limits an entry to named clients; \"headers\" values use the neutral ${VAR} form and are rewritten to each client's own syntax.",
+  "remoteServers": [
+    {"key": "parallel", "url": "https://mcp.parallel.ai/mcp", "auth": "none", "writes": false, "timeout": 120000, "purpose": "Web search, page fetch and research (Parallel). Use it to check a company, a recruiter, a site's real behaviour or a tool's current documentation before acting, instead of guessing."},
+    {"key": "browserless", "url": "https://mcp.browserless.io/mcp", "auth": "key", "writes": false, "timeout": 180000, "clients": ["opencode"], "headers": {"Authorization": "Bearer ${BROWSERLESS_API_KEY}"},    "purpose": "Hosted cloud browsers (Browserless): scrape and drive a remote browser for pages the local Chrome controller cannot reach. Needs BROWSERLESS_API_KEY in the environment; the key is never written into a config file. Read-only helper, never applies anywhere."
+  },
+  {
+    "key": "composio",
+    "url": "https://connect.composio.dev/mcp",
+    "auth": "key",
+    "writes": true,
+    "timeout": 120000,
+    "clients": [
+      "codebuff"
+    ],
+    "headers": {
+      "x-consumer-api-key": "${COMPOSIO_CONSUMER_KEY}"
+    },
+    "purpose": "The connected mailbox and calendar through Composio: application confirmations land in the Outlook \"Candidatures\" folder, interview invitations stay in the Inbox. Needs COMPOSIO_CONSUMER_KEY (a ck_ consumer key from the Composio dashboard, not an ak_ project key). Reading is free; sending, moving and deleting mail runs as a dry run and needs the human's approval for that exact message."
+  }
+]
+}

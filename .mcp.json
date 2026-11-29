@@ -1,0 +1,122 @@
+{
+  "mcpServers": {
+    "job-hunt": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\hub\\dist\\index.js"
+      ]
+    },
+    "kedma-tn": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\kedma\\dist\\index.js"
+      ]
+    },
+    "emploi-tunisie": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\emploi-tunisie-travail\\dist\\index.js"
+      ]
+    },
+    "concourstunisie": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\concourstunisie\\dist\\index.js"
+      ]
+    },
+    "ins": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\ins\\dist\\index.js"
+      ]
+    },
+    "talents2germany": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\talents2germany\\dist\\index.js"
+      ]
+    },
+    "tunisietravail": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\tunisietravail\\dist\\index.js"
+      ]
+    },
+    "tunisie-concours": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\tunisie-concours\\dist\\index.js"
+      ]
+    },
+    "emploitunisie": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\emploitunisie\\dist\\index.js"
+      ]
+    },
+    "tanitjobs": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\tanitjobs\\dist\\index.js"
+      ]
+    },
+    "keejob": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\keejob\\dist\\index.js"
+      ]
+    },
+    "tunisiejob": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\tunisiejob\\dist\\index.js"
+      ]
+    },
+    "bayt": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\bayt\\dist\\index.js"
+      ]
+    },
+    "indeed": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\indeed\\dist\\index.js"
+      ]
+    },
+    "freelancermap": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\freelancermap\\dist\\index.js"
+      ]
+    },
+    "careeros": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\careeros\\dist\\index.js"
+      ]
+    },
+    "tunisiefreelance": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\tunisiefreelance\\dist\\index.js"
+      ]
+    },
+    "remoteboards": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\remoteboards\\dist\\index.js"
+      ]
+    },
+    "emploi-nat": {
+      "command": "node",
+      "args": [
+        "C:\\Projects\\job-hunt\\servers\\emploi-nat\\dist\\index.js"
+      ]
+    },
+    "parallel": {
+      "type": "http",
+      "url": "https://mcp.parallel.ai/mcp"
+    }
+  }
+}

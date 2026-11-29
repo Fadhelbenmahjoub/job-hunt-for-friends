@@ -1,0 +1,33 @@
+{
+  "name": "freelancermap-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for freelancermap.com: project search, details, watchlist, messages and applications",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "freelancermap-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "unit": "node test/unit.mjs",
+    "smoke": "node test/smoke.mjs",
+    "verify": "npm run build && npm run typecheck && npm run unit && npm run smoke"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "job-application-core": "*",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

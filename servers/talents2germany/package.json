@@ -1,0 +1,31 @@
+{
+  "name": "talents2germany-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for the Talents2Germany candidate portal (candidate.talents2germany.de) — read-only profile and site info via the signed-in session",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": { "talents2germany-mcp": "dist/index.js" },
+  "files": ["dist", "README.md", "docs"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "unit": "node test/unit.mjs",
+    "smoke": "node test/smoke.mjs",
+    "verify": "npm run build && npm run typecheck && npm run unit && npm run smoke"
+  },
+  "keywords": ["mcp", "talents2germany", "jobs", "germany"],
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "job-application-core": "*",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

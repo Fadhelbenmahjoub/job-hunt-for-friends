@@ -1,0 +1,54 @@
+{
+  "name": "kedma-tn-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Kedma.TN — Tunisian concours and job listings",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "kedma-tn-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "docs",
+    "examples"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "smoke": "node test/smoke.mjs",
+    "probe": "node scripts/probe.mjs",
+    "test": "npm run build && node test/unit.mjs && node test/e2e.mjs",
+    "test:unit": "node test/unit.mjs",
+    "test:e2e": "node test/e2e.mjs",
+    "test:extended": "node test/extended.mjs",
+    "test:audit": "node test/audit.mjs",
+    "test:protocol": "node test/protocol.mjs",
+    "verify": "npm run build && npm run typecheck && node test/unit.mjs && node test/e2e.mjs && node test/extended.mjs && node test/audit.mjs && node test/protocol.mjs && npm run probe",
+    "e2e": "node test/e2e.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "kedma",
+    "tunisia",
+    "concours",
+    "jobs",
+    "emploi"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "job-application-core": "*",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

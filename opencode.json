@@ -1,0 +1,192 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "job-hunt": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\hub\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 30000
+    },
+    "kedma-tn": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\kedma\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 30000
+    },
+    "emploi-tunisie": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\emploi-tunisie-travail\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "concourstunisie": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\concourstunisie\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "ins": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\ins\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "talents2germany": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\talents2germany\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "tunisietravail": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\tunisietravail\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "tunisie-concours": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\tunisie-concours\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "emploitunisie": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\emploitunisie\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 120000
+    },
+    "tanitjobs": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\tanitjobs\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "keejob": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\keejob\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "tunisiejob": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\tunisiejob\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "bayt": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\bayt\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 120000
+    },
+    "indeed": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\indeed\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 120000
+    },
+    "freelancermap": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\freelancermap\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "careeros": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\careeros\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 120000
+    },
+    "tunisiefreelance": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\tunisiefreelance\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 120000
+    },
+    "remoteboards": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\remoteboards\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "emploi-nat": {
+      "type": "local",
+      "command": [
+        "node",
+        "C:\\Projects\\job-hunt\\servers\\emploi-nat\\dist\\index.js"
+      ],
+      "enabled": true,
+      "timeout": 120000
+    },
+    "parallel": {
+      "type": "remote",
+      "url": "https://mcp.parallel.ai/mcp",
+      "enabled": true,
+      "timeout": 120000
+    },
+    "browserless": {
+      "type": "remote",
+      "url": "https://mcp.browserless.io/mcp",
+      "enabled": true,
+      "timeout": 180000,
+      "oauth": false,
+      "headers": {
+        "Authorization": "Bearer {env:BROWSERLESS_API_KEY}"
+      }
+    }
+  }
+}

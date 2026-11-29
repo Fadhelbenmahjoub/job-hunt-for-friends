@@ -1,0 +1,29 @@
+{
+  "name": "job-hunt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "the candidate's job-search workspace: one MCP server per job site, a shared core and a controlled browser.",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "servers/*",
+    "tools/browser"
+  ],
+  "scripts": {
+    "browser": "npm start --workspace job-application-browser",
+    "build": "npm run build --workspaces --if-present",
+    "call": "node scripts/mcp-call.mjs",
+    "check": "node scripts/check.mjs",
+    "check:auth": "node scripts/auth-check.mjs",
+    "check:skills": "node scripts/check-skills.mjs",
+    "check:live": "node scripts/check.mjs --live",
+    "config": "node scripts/gen-mcp-config.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "scan": "node scripts/scan-jobs.mjs",
+    "session": "node scripts/save-session.mjs",
+    "sweep": "node scripts/sweep.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

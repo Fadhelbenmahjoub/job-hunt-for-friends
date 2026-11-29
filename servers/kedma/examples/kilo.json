@@ -1,0 +1,10 @@
+{
+  "mcp": {
+    "kedma-tn": {
+      "type": "local",
+      "command": ["node", "C:\\Projects\\job-hunt\\servers\\kedma\\dist\\index.js"],
+      "enabled": true,
+      "timeout": 30000
+    }
+  }
+}

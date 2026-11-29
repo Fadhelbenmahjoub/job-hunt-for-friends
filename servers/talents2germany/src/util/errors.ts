@@ -1,0 +1,1 @@
+export { AppError } from "job-application-core";
