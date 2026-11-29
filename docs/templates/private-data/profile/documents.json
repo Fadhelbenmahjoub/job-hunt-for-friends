@@ -1,0 +1,6 @@
+{
+  "$comment": "Describes the files in Documents\\Education and Diplomas (and CVs) for the hub's list_documents tool. Keys are file names, matched case-insensitively. Kinds: identity, diploma, transcript, certificate, cv, other. Add an entry when you add a document.",
+  "documents": {
+    "example-diploma.pdf": { "kind": "diploma", "description": "Example entry: replace with your own files, then delete this line." }
+  }
+}

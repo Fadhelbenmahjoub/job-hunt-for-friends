@@ -3,6 +3,11 @@
 Read this file before doing anything here. It is the only source of rules for
 this workspace; `CLAUDE.md` and every other agent file just point to it.
 
+**First run on a new PC?** Follow [docs/GETTING-STARTED.md](docs/GETTING-STARTED.md) first:
+install, private data folder, the questions to ask the human
+([docs/FIRST-RUN-QUESTIONS.md](docs/FIRST-RUN-QUESTIONS.md)) and site sign-ins. To support a new
+job site, follow [docs/ADD-A-PLATFORM.md](docs/ADD-A-PLATFORM.md).
+
 This workspace is <your name>'s job search: one MCP server per job site,
 a hub server that ties them together, a shared core library and a browser the
 human can watch.
@@ -11,7 +16,7 @@ human can watch.
 
 | What | Where |
 |---|---|
-| Code (this folder) | `C:\Projects\job-hunt` |
+| Code (this folder) | `C:\Projects\job-hunt` or wherever it was cloned (run `npm run config` after moving it) |
 | Private data | `C:\Users\<you>\Documents\work applications` |
 | Diplomas, ID scans, certificates | `C:\Users\<you>\Documents\Education and Diplomas` |
 | Current CVs (French and English PDF) | `C:\Users\<you>\Documents\Projects\MY CV\current` |
@@ -26,7 +31,11 @@ C:\Projects\job-hunt
   tools\browser        visible Chrome controller (Playwright) on 127.0.0.1:7788
   scripts              check.mjs, doctor.mjs, gen-mcp-config.mjs, mcp-call.mjs, scan-jobs.mjs
   mcp\                 generated client configs (never edit by hand)
-  docs\HANDOFF.md      start here: current state, what to do next, how to ask
+  docs\GETTING-STARTED.md  first run on a new PC: install, data folder, sign-ins
+  docs\FIRST-RUN-QUESTIONS.md  what to ask the human to fill the profile
+  docs\ADD-A-PLATFORM.md     how to add a server for a new job site
+  docs\templates\private-data  starting files for the private data folder
+  docs\HANDOFF.md      current state, what to do next, how to ask
   docs\PROMPTS.md      ready-made prompts to give an AI for each kind of task
   docs\AGENT-MANUAL.md how to run the search: the loop, the browser, forms, APIs, letters, failure playbook
   docs\MASTERY.md      the training loop: nine gates, evidence ladder, drills, self-scoring, skill promotion

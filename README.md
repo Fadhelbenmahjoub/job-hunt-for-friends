@@ -7,7 +7,12 @@ and a visible browser for the sites that need one.
 ## Using this copy
 
 This is a cleaned copy for friends: it contains no personal data, no CV, no sessions and no
-application history. Everything personal lives outside the repo and is yours to create:
+application history. **Open the folder in your AI tool and tell it: "Follow
+docs/GETTING-STARTED.md".** It installs everything, creates your private data folder from
+`docs/templates/private-data`, asks you the questions in `docs/FIRST-RUN-QUESTIONS.md`, and
+helps you sign in to the job sites. To add a site, see `docs/ADD-A-PLATFORM.md`.
+
+Everything personal lives outside the repo and is yours to create:
 
 - **Your data folder**: `%USERPROFILE%\Documents\work applications` (or set `JOB_HUNT_DATA`).
   The hub reads `profile\applicant-profile.md`, `tracker.md` and `receipts\` from there.
@@ -21,7 +26,7 @@ application history. Everything personal lives outside the repo and is yours to 
   replace them with your own details in your private data folder, never in the repo.
 
 ```powershell
-cd C:\Projects\job-hunt
+cd <the folder you unzipped or cloned>
 npm install
 npm run build
 npm run doctor      # is everything healthy?
